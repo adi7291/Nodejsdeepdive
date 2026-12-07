@@ -1,0 +1,11 @@
+// Module in node js are of 3 types
+/** 1. Built in module (Modules provided by node js)
+ *  2. 3rd party Modules (created by developer and can be installed by using npm)
+ *  3. Custom Modules.
+ *
+ */
+
+// 1. Built-in Modules:::
+
+// File system Modules(fs)
+ require function is used to  import the built in module.

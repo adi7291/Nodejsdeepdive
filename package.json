@@ -1,0 +1,31 @@
+{
+  "name": "modules",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/adi7291/Nodejsdeepdive#readme",
+  "bugs": {
+    "url": "https://github.com/adi7291/Nodejsdeepdive/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/adi7291/Nodejsdeepdive.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "03-module.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "01":"tsx src/01-process-object.ts",
+    "02":"tsx src/02-crypto.ts",
+    "03":"tsx src/03-os-module.ts",
+    "04":"tsx src/04-path-module.ts"
+  },
+  "dependencies": {
+    "@types/node": "^26.6.11"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}

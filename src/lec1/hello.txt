@@ -1,0 +1,6 @@
+hi there i am here
+This is the second line adding using vim editor tried to save and exit but couldnot do it in one go 
+One more time i am repeating it to practice how to exit  from vim editor
+3rd time using nano editor ti edit the file.
+again using vim editor to  edit the file and do some changes int he file this time i am using relative path which editing it from different location and targeting hello.txt from different location on the terminal
+

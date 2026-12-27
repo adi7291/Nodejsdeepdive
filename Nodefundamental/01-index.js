@@ -1,22 +1,8 @@
+// if we remove these  code like sum and multiply in different file then this become one module. This will make our main file clean and we can use these module in the required files.
 /**
- * we will learn about module
- * types of module
- * which one is better to use
- *
+ * require is a function and it takes path as argument and its return value is module.exports
  */
-
-var num = 100; // is it a global variable in node js?
-console.log(num);
-
-global.num2 = 200;
-console.log(num2); // this will be in global variable
-
-function sum(...nums) {
-  return nums.reduce((curr, acc) => curr + acc, 0);
-}
-console.log(sum(10, 20, 30));
-
-function multiply(...nums) {
-  return nums.reduce((acc, curr) => acc * curr, 1);
-}
+const sum = require("./sum");
+const multiply = require("./multiply");
 console.log(multiply(1, 2, 3, 4));
+console.log(sum(10, 20, 30));
